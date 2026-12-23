@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these analysis scripts, please cite the associated F1000Research article and archived release."
+title: "Antibiotic Residues in Aquaculture and Crop Production: A Bibliometric and Content Analysis of Detection Methods, Regulatory Limits, and Resistance Risk — Analysis Code"
+version: 1.0.0
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/open-science-repro/antibiotic-residues-agro-biblio"
+authors:
+  - family-names: "Rahmah"
+    given-names: "Muti'ah"
+    orcid: "https://orcid.org/0009-0005-3483-1747"
